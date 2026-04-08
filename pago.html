@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Pago</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #121212;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.box {
+  background: #181818;
+  padding: 40px;
+  border-radius: 15px;
+  width: 320px;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #1db954;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1ed760;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Información de pago</h2>
+
+  <input type="text" placeholder="Número de tarjeta">
+  <input type="text" placeholder="MM/AA">
+  <input type="text" placeholder="CVV">
+  <input type="text" placeholder="Dirección">
+
+  <button onclick="fin()">Activar Premium</button>
+</div>
+
+<script>
+function fin() {
+  alert("¡Bienvenido a Premium! 🎉");
+}
+</script>
+
+</body>
+</html>

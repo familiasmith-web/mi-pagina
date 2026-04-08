@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registro</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #121212;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.box {
+  background: #181818;
+  padding: 40px;
+  border-radius: 15px;
+  width: 300px;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #1db954;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1ed760;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Crear cuenta</h2>
+
+  <input type="email" placeholder="Correo electrónico">
+  <input type="password" placeholder="Contraseña">
+
+  <button onclick="next()">Continuar</button>
+</div>
+
+<script>
+function next() {
+  window.location.href = "pago.html";
+}
+</script>
+
+</body>
+</html>
